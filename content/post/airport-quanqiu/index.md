@@ -3,9 +3,8 @@ title: 全球云机场怎么样？IPLC/IEPL 线路、套餐与限制
 description: 全球云机场使用评测，包括 IPLC/IEPL 专线、节点地区、流媒体和 AI 解锁、客户端支持、订阅限制及优惠码。
 slug: airport-quanqiu
 date: 2026-08-16T00:00:00+08:00
-lastmod: 2026-08-16T00:00:00+08:00
+lastmod: 2026-08-27T00:00:00+08:00
 image: cover.jpg
-draft: true
 categories:
   - passgfw
 tags:
@@ -75,4 +74,5 @@ weight: 14
 
 ## 更新记录
 
+- 2026-08-27：完成内容复核并正式发布独立评测页面。
 - 2026-08-16：从总榜拆分为独立草稿，保留专线、节点、客户端、套餐和测速信息。
