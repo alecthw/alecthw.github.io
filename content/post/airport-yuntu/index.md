@@ -40,7 +40,7 @@ weight: 11
 ## 套餐、优惠码与入口
 
 {{< airport
-  url="https://vip.ytjcok.org/#/register?code=dyGofOZw"
+  url="https://super.ytjcok.org/#/register?code=dyGofOZw"
   protocol="AnyTLS"
   sub="支持订阅链接，可在小火箭等第三方客户端使用"
   sub_status="ok"

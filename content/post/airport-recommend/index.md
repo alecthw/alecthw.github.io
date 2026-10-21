@@ -45,7 +45,7 @@ weight: 1
 
 | 🎯 使用需求 | 🛫 机场 | ✨ 主要特点 | 🔗 第三方订阅 | 🚀 直达 | 📖 详细评测 |
 | --- | --- | --- | --- | --- | --- |
-| 🏠 日常主力，稳定省心 | 云图机场 | 金融级跨境专线，全线统一 1 倍率 | ✅ 支持 | [🚀 官网直达](https://vip.ytjcok.org/#/register?code=dyGofOZw) | [📖 云图机场评测](/p/airport-yuntu/) |
+| 🏠 日常主力，稳定省心 | 云图机场 | 金融级跨境专线，全线统一 1 倍率 | ✅ 支持 | [🚀 官网直达](https://super.ytjcok.org/#/register?code=dyGofOZw) | [📖 云图机场评测](/p/airport-yuntu/) |
 | 📦 大流量与全平台使用 | 寰宇云 | 直连与专线混合，流媒体及 AI 解锁齐全 | ✅ 支持 | [🚀 官网直达](http://hyy.52kok.cn/#/register?code=nzwnfjmd) | [📖 寰宇云机场评测](/p/airport-huanyu/) |
 | 💰 低价高速入门 | 九云 | 6 元/月 150G，Reality 直连，覆盖常用地区 | ✅ 支持 | [🚀 官网直达](https://888.jiuyundl.com/#/register?code=gwGAL1SV) | [📖 九云机场评测](/p/airport-jiuyun/) |
 | ⚡ 入门专线 | 全球云 | IPLC / IEPL 专线，多地区节点 | ⚠️ 需联系客服获取 | [🚀 官网直达](https://kaelthw.gcvipaff.com/#/?code=515drxRl) | [📖 全球云机场评测](/p/airport-quanqiu/) |
@@ -82,7 +82,7 @@ Netflix、Disney+、TikTok、ChatGPT、Gemini 等服务会持续调整风控。�
 [查看云图机场完整评测](/p/airport-yuntu/)
 
 {{< airport
-  url="https://vip.ytjcok.org/#/register?code=dyGofOZw"
+  url="https://super.ytjcok.org/#/register?code=dyGofOZw"
   protocol="AnyTLS"
   sub="支持订阅链接，可在小火箭等第三方客户端使用"
   sub_status="ok"

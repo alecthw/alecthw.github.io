@@ -62,7 +62,7 @@ Clash Mi 本身不提供节点或流量。它只负责读取订阅、连接节�
 云图更适合日常主力使用：全线统一 1 倍率，同时提供第三方订阅和自研客户端。第一次购买建议先月付测试，不要因为长期套餐单价低就一次投入过多。
 
 {{< airport
-  url="https://vip.ytjcok.org/#/register?code=dyGofOZw"
+  url="https://super.ytjcok.org/#/register?code=dyGofOZw"
   protocol="AnyTLS"
   sub="支持第三方订阅；导入 Clash Mi 时请选择 Clash/Mihomo 格式"
   sub_status="ok"
