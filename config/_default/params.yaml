@@ -5,7 +5,7 @@ mainSections:
 # Output page's full content in RSS.
 rssFullContent: true
 
-favicon: /favicon.ico
+favicon: img/favicon.ico
 
 footer:
   since: 2015
@@ -16,10 +16,7 @@ dateFormat:
 sidebar:
   emoji:
   subtitle: 挖坑埋雷 甩锅推诿
-  avatar:
-    enabled: true
-    local: true
-    src: img/avatar.gif
+  avatar: img/avatar.gif
 article:
   headingAnchor : false
   math: false
@@ -47,16 +44,11 @@ opengraph:
   twitter:
     site: ""
     card: summary_large_image
-defaultImage:
-  opengraph:
-    enabled: false
-    local: false
-    src: ""
 colorScheme:
   toggle: true
   default: auto
 imageProcessing:
-  cover:
+  thumbnail:
     enabled: true
   content:
     enabled: true

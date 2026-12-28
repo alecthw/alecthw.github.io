@@ -13,11 +13,13 @@ social:
     url: https://github.com/alecthw
     params:
       icon: brand-github
+      newtab: true
   - identifier: telegram
     name: Telegram
     url: https://t.me/alecthw
     params:
       icon: brand-telegram
+      newtab: true
   # - identifier: twitter
   #   name: Twitter
   #   url: https://twitter.com
