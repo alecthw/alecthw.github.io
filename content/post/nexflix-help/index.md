@@ -31,7 +31,7 @@ Nextflix, Disney+ 和 Prime Vedio 是有中文字幕的，推荐在新加坡区�
 
 国外的大部分流媒体厂商，基本都禁止了大陆 IP，并且会检测 VPN。所以，一个能解锁流媒体的 VPN 是必备条件。
 
-目前大部分机场，基本都解锁了 Nextflix，其他的流媒体不是都解锁，购买时请注意下说明。[机场推荐](/p/airport-recommend/)。
+目前大部分机场，基本都解锁了 Nextflix，其他的流媒体不是都解锁，购买时请注意下说明。[机场推荐](/p/airport-recommend/)。标了原生 IP 或家宽的节点也不一定能全部解锁，几种线路的区别可以看[机场线路怎么看：直连、中转、专线与家宽节点](https://tech.nodeuno.com/getting-started/airport-lines-and-nodes)。
 
 手机科学上网教程可以参考：[手把手教你科学上网：Clash Mi 手机端教程](/p/clashmi-help-mobile/)
 

@@ -235,7 +235,7 @@ Clash Mi 官方 FAQ 说明，iOS 对 VPN 扩展有严格的内存上限。规则
 
 对于第一次使用的人，最稳妥的顺序是：**先确认 Clash/Mihomo 订阅格式，再用规则模式连接，最后才调整 TUN、DNS 和覆写**。一次只改一个选项，出现问题才知道是哪一步造成的。
 
-需要进一步比较客户端，可以参考 [uuFly Lab 的客户端选择指南](https://lab.uufly.org/zh/getting-started/choose-client)；需要看境外流媒体，可以继续阅读[Netflix、Disney+ 等流媒体教程](/p/netflix-help/)。
+需要进一步比较客户端，可以参考 [NodeUno Tech 的客户端选择指南](https://tech.nodeuno.com/getting-started/choose-client)；需要看境外流媒体，可以继续阅读[Netflix、Disney+ 等流媒体教程](/p/netflix-help/)。
 
 ## 截图与资料来源
 
