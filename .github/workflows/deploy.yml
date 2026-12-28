@@ -11,15 +11,10 @@ on:
       - ".gitignore"
       - "LICENSE"
       - "README.md"
+  # Build every PR (no paths-ignore: a required check that never runs blocks merging forever).
   pull_request:
     branches:
       - master
-    paths-ignore:
-      - ".github/**"
-      - ".vscode/**"
-      - ".gitignore"
-      - "LICENSE"
-      - "README.md"
 
 env:
   HUGO_VERSION: "0.173.2"
@@ -58,7 +53,7 @@ jobs:
 
 
       - name: Deploy 🚀
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/master'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages
@@ -67,7 +62,7 @@ jobs:
           single-commit: true
 
       - name: Deploy uufly.org
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/master'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: uufly.org
