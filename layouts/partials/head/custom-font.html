@@ -1,0 +1,10 @@
+{{/* Override: the theme loads Google Fonts with a render-blocking stylesheet, which leaves the page
+     blank wherever fonts.googleapis.com is unreachable. Load it from JS so it never blocks rendering. */ -}}
+<script>
+(function () {
+  var font = document.createElement('link');
+  font.rel = 'stylesheet';
+  font.href = 'https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap';
+  document.head.appendChild(font);
+})();
+</script>

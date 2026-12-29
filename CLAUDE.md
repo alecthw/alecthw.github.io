@@ -8,18 +8,18 @@ A personal Hugo blog (`小甲哥の垃圾工厂`, zh-cn) deployed to GitHub Page
 
 ## Commands
 
-Requires Hugo **extended** (the deploy workflow pins `latest`) and Go ≥ 1.21 (for `hugo mod`).
+Requires Hugo ≥ 0.157 **extended**, [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) on `PATH` (theme v4 compiles SCSS with it) and Go ≥ 1.21 (for `hugo mod`). The deploy workflow pins the Hugo and Dart Sass versions; bump them on purpose, together with a local build.
 
 - Local dev server with drafts: `hugo server -D`
 - Production build (matches CI): `hugo --minify --gc`
-- Update theme module to latest: `hugo mod get -u github.com/CaiJimmy/hugo-theme-stack/v3 && hugo mod tidy`
+- Update theme module to latest: `hugo mod get -u github.com/CaiJimmy/hugo-theme-stack/v4 && hugo mod tidy`
 - Pull module sources locally (needed once after clone, and after theme bumps): `hugo mod get`
 
 There are no tests, linters, or package.json — JS in `assets/js/` is concatenated and fingerprinted by Hugo Pipes at build time.
 
 ## Deploy
 
-`.github/workflows/deploy.yml` runs on push to `master` and builds **two** sites in one job:
+`.github/workflows/deploy.yml` runs on push to `master` and builds **two** sites in one job (on pull requests it only builds, the deploy steps are skipped):
 
 1. Default `baseURL` → `public/` → pushed to `gh-pages` branch (serves `alecthw.github.io`).
 2. `--baseURL https://www.uufly.org/` → `public_uufly.org/` → pushed to `uufly.org` branch (serves the mirror).
@@ -63,4 +63,4 @@ Comments use **giscus** wired to this repo's Discussions; the repo ID / category
 
 - `static/` files are copied verbatim to the site root (e.g. `BingSiteAuth.xml`, `googlea9e618d1a7f44859.html`, `socks5.pac`) — these are domain-verification / utility files, don't rename them.
 - The `tag` menu entry in [menu.yaml](config/_default/menu.yaml) is an **external affiliate link**, not a real `/tags/` page. Don't "fix" it.
-- `defaultContentLanguage: zh-cn` + `hasCJKLanguage: true` — required for correct `.WordCount` / `.Summary`. Leave both set when adding more languages.
+- `defaultContentLanguage: zh` + `hasCJKLanguage: true` — required for correct `.WordCount` / `.Summary`. Leave both set when adding more languages.

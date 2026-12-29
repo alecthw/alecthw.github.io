@@ -11,15 +11,14 @@ on:
       - ".gitignore"
       - "LICENSE"
       - "README.md"
+  # Build every PR (no paths-ignore: a required check that never runs blocks merging forever).
   pull_request:
     branches:
       - master
-    paths-ignore:
-      - ".github/**"
-      - ".vscode/**"
-      - ".gitignore"
-      - "LICENSE"
-      - "README.md"
+
+env:
+  HUGO_VERSION: "0.173.2"
+  DART_SASS_VERSION: "2.3.0"
 
 jobs:
   build:
@@ -39,8 +38,13 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.168.0"
+          hugo-version: ${{ env.HUGO_VERSION }}
           extended: true
+
+      - name: Setup Dart Sass
+        run: |
+          curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
 
       - name: Build
         run: |
@@ -49,6 +53,7 @@ jobs:
 
 
       - name: Deploy 🚀
+        if: github.ref == 'refs/heads/master'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages
@@ -57,6 +62,7 @@ jobs:
           single-commit: true
 
       - name: Deploy uufly.org
+        if: github.ref == 'refs/heads/master'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: uufly.org
