@@ -26,7 +26,7 @@ sing-box 的 iOS App Store 版本停止更新后，不建议新用户继续照�
 
 本文以手机端为主，不讲复杂原理，只完成“购买订阅、安装客户端、导入配置、开启连接”四件事；最后再补充电脑端和常见故障排查。
 
-> **资料说明：**Clash Mi 的平台支持、系统要求、下载链接和操作步骤均以[官方网站](https://clashmi.app/)、[官方用户手册](https://clashmi.app/guide/)与[官方 GitHub 仓库](https://github.com/KaringX/clashmi)为准，核对时间为 2026-08-16。
+> **资料说明**：Clash Mi 的平台支持、系统要求、下载链接和操作步骤均以[官方网站](https://clashmi.app/)、[官方用户手册](https://clashmi.app/guide/)与[官方 GitHub 仓库](https://github.com/KaringX/clashmi)为准，核对时间为 2026-08-16。
 
 ## 先看结论：十分钟完成连接
 
@@ -53,7 +53,7 @@ sing-box 的 iOS App Store 版本停止更新后，不建议新用户继续照�
 
 Clash Mi 本身不提供节点或流量。它只负责读取订阅、连接节点和执行分流规则。
 
-> **最重要的兼容性提醒：**Clash Mi 官方 FAQ 明确说明，它只支持 Clash 格式的 `.yaml` / `.yml` 配置，不支持 sing-box、v2ray 等专用订阅。机场面板如果能选择订阅类型，请选 **Clash、Mihomo 或 Clash Meta**，不要复制旧教程里的 sing-box 专用链接。
+> **最重要的兼容性提醒**：Clash Mi 官方 FAQ 明确说明，它只支持 Clash 格式的 `.yaml` / `.yml` 配置，不支持 sing-box、v2ray 等专用订阅。机场面板如果能选择订阅类型，请选 **Clash、Mihomo 或 Clash Meta**，不要复制旧教程里的 sing-box 专用链接。
 
 ## 第一步：购买机场并复制订阅
 
